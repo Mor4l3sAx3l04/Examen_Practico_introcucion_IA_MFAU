@@ -1,0 +1,427 @@
+{
+    "media": 24.78,
+    "mediana": 22.25,
+    "moda": 10.3,
+    "frecuencia_color": {
+        "Verde": 19,
+        "Amarillo": 14,
+        "Blanco": 13
+    },
+    "frecuencia_relativa": {
+        "Verde": 0.41304347826086957,
+        "Amarillo": 0.30434782608695654,
+        "Blanco": 0.2826086956521739
+    },
+    "frecuencia_acumulada": {
+        "Verde": 19,
+        "Amarillo": 33,
+        "Blanco": 46
+    },
+    "stats": {
+        "peso": {
+            "min": 5.9,
+            "max": 13.5,
+            "mean": 9.88478260869565,
+            "mediana": 10.25,
+            "std": 2.1108152602257575,
+            "var": 4.455541062801933,
+            "percentiles": {
+                "25": 8.125,
+                "50": 10.25,
+                "75": 11.4
+            }
+        },
+        "altura": {
+            "min": 50.0,
+            "max": 81.0,
+            "mean": 69.04347826086956,
+            "mediana": 70.5,
+            "std": 7.8058568374127635,
+            "var": 60.93140096618359,
+            "percentiles": {
+                "25": 64.25,
+                "50": 70.5,
+                "75": 75.0
+            }
+        },
+        "velocidad": {
+            "min": 10.2,
+            "max": 58.3,
+            "mean": 24.782608695652176,
+            "mediana": 22.25,
+            "std": 10.589309165334338,
+            "var": 112.1334685990338,
+            "percentiles": {
+                "25": 18.275000000000002,
+                "50": 22.25,
+                "75": 29.375
+            }
+        }
+    },
+    "correlacion": {
+        "peso_altura": 0.13518119875171086,
+        "peso_velocidad": 0.1788527195071658,
+        "altura_velocidad": -0.13298744736894308
+    },
+    "info_general": {
+        "total_registros": 46,
+        "total_colores": 3,
+        "color_mas_frecuente": "Verde",
+        "velocidad_maxima": 58.3,
+        "velocidad_minima": 10.2
+    },
+    "outliers": [
+        {
+            "peso": 7.3,
+            "altura": 51,
+            "velocidad": 55.4,
+            "color": "Blanco"
+        },
+        {
+            "peso": 7.9,
+            "altura": 60,
+            "velocidad": 58.3,
+            "color": "Amarillo"
+        }
+    ],
+    "ranking_velocidad": [
+        {
+            "peso": 7.9,
+            "altura": 60,
+            "velocidad": 58.3,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 7.3,
+            "altura": 51,
+            "velocidad": 55.4,
+            "color": "Blanco"
+        },
+        {
+            "peso": 6.3,
+            "altura": 77,
+            "velocidad": 42.6,
+            "color": "Verde"
+        },
+        {
+            "peso": 13.5,
+            "altura": 68,
+            "velocidad": 41.0,
+            "color": "Verde"
+        },
+        {
+            "peso": 6.5,
+            "altura": 72,
+            "velocidad": 38.3,
+            "color": "Verde"
+        },
+        {
+            "peso": 10.5,
+            "altura": 74,
+            "velocidad": 36.3,
+            "color": "Verde"
+        },
+        {
+            "peso": 13.1,
+            "altura": 59,
+            "velocidad": 35.2,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 12.9,
+            "altura": 55,
+            "velocidad": 33.8,
+            "color": "Blanco"
+        },
+        {
+            "peso": 12.5,
+            "altura": 62,
+            "velocidad": 32.4,
+            "color": "Blanco"
+        },
+        {
+            "peso": 10.2,
+            "altura": 70,
+            "velocidad": 31.7,
+            "color": "Amarillo"
+        }
+    ],
+    "datos": [
+        {
+            "peso": 7.2,
+            "altura": 50,
+            "velocidad": 10.3,
+            "color": "Blanco"
+        },
+        {
+            "peso": 8.5,
+            "altura": 66,
+            "velocidad": 10.3,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 9.8,
+            "altura": 73,
+            "velocidad": 10.2,
+            "color": "Verde"
+        },
+        {
+            "peso": 6.5,
+            "altura": 72,
+            "velocidad": 16.4,
+            "color": "Verde"
+        },
+        {
+            "peso": 7.5,
+            "altura": 81,
+            "velocidad": 18.8,
+            "color": "Verde"
+        },
+        {
+            "peso": 10.1,
+            "altura": 73,
+            "velocidad": 19.7,
+            "color": "Verde"
+        },
+        {
+            "peso": 11.0,
+            "altura": 66,
+            "velocidad": 15.6,
+            "color": "Blanco"
+        },
+        {
+            "peso": 11.0,
+            "altura": 75,
+            "velocidad": 21.2,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 11.2,
+            "altura": 75,
+            "velocidad": 21.9,
+            "color": "Blanco"
+        },
+        {
+            "peso": 11.3,
+            "altura": 69,
+            "velocidad": 24.2,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 11.4,
+            "altura": 76,
+            "velocidad": 21.0,
+            "color": "Blanco"
+        },
+        {
+            "peso": 11.4,
+            "altura": 76,
+            "velocidad": 21.4,
+            "color": "Verde"
+        },
+        {
+            "peso": 11.7,
+            "altura": 69,
+            "velocidad": 21.3,
+            "color": "Verde"
+        },
+        {
+            "peso": 12.9,
+            "altura": 64,
+            "velocidad": 22.2,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 12.9,
+            "altura": 55,
+            "velocidad": 33.8,
+            "color": "Blanco"
+        },
+        {
+            "peso": 10.3,
+            "altura": 76,
+            "velocidad": 27.4,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 9.7,
+            "altura": 71,
+            "velocidad": 25.7,
+            "color": "Verde"
+        },
+        {
+            "peso": 10.8,
+            "altura": 64,
+            "velocidad": 24.9,
+            "color": "Verde"
+        },
+        {
+            "peso": 11.0,
+            "altura": 78,
+            "velocidad": 23.1,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 10.2,
+            "altura": 70,
+            "velocidad": 31.7,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 10.5,
+            "altura": 74,
+            "velocidad": 36.3,
+            "color": "Verde"
+        },
+        {
+            "peso": 6.5,
+            "altura": 72,
+            "velocidad": 38.3,
+            "color": "Verde"
+        },
+        {
+            "peso": 6.3,
+            "altura": 77,
+            "velocidad": 42.6,
+            "color": "Verde"
+        },
+        {
+            "peso": 7.3,
+            "altura": 51,
+            "velocidad": 55.4,
+            "color": "Blanco"
+        },
+        {
+            "peso": 7.9,
+            "altura": 60,
+            "velocidad": 58.3,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 9.1,
+            "altura": 68,
+            "velocidad": 18.1,
+            "color": "Verde"
+        },
+        {
+            "peso": 9.3,
+            "altura": 74,
+            "velocidad": 20.5,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 10.6,
+            "altura": 79,
+            "velocidad": 26.8,
+            "color": "Blanco"
+        },
+        {
+            "peso": 11.8,
+            "altura": 72,
+            "velocidad": 28.4,
+            "color": "Verde"
+        },
+        {
+            "peso": 12.1,
+            "altura": 67,
+            "velocidad": 30.1,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 6.8,
+            "altura": 65,
+            "velocidad": 14.2,
+            "color": "Blanco"
+        },
+        {
+            "peso": 7.1,
+            "altura": 58,
+            "velocidad": 12.7,
+            "color": "Blanco"
+        },
+        {
+            "peso": 8.8,
+            "altura": 80,
+            "velocidad": 17.9,
+            "color": "Verde"
+        },
+        {
+            "peso": 9.5,
+            "altura": 73,
+            "velocidad": 22.3,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 10.0,
+            "altura": 70,
+            "velocidad": 19.0,
+            "color": "Verde"
+        },
+        {
+            "peso": 11.6,
+            "altura": 77,
+            "velocidad": 25.1,
+            "color": "Blanco"
+        },
+        {
+            "peso": 12.3,
+            "altura": 63,
+            "velocidad": 29.7,
+            "color": "Verde"
+        },
+        {
+            "peso": 13.1,
+            "altura": 59,
+            "velocidad": 35.2,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 13.5,
+            "altura": 68,
+            "velocidad": 41.0,
+            "color": "Verde"
+        },
+        {
+            "peso": 5.9,
+            "altura": 55,
+            "velocidad": 11.8,
+            "color": "Blanco"
+        },
+        {
+            "peso": 6.2,
+            "altura": 60,
+            "velocidad": 13.5,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 8.0,
+            "altura": 76,
+            "velocidad": 16.0,
+            "color": "Verde"
+        },
+        {
+            "peso": 9.4,
+            "altura": 71,
+            "velocidad": 21.7,
+            "color": "Blanco"
+        },
+        {
+            "peso": 10.7,
+            "altura": 66,
+            "velocidad": 24.0,
+            "color": "Amarillo"
+        },
+        {
+            "peso": 11.5,
+            "altura": 80,
+            "velocidad": 27.6,
+            "color": "Verde"
+        },
+        {
+            "peso": 12.5,
+            "altura": 62,
+            "velocidad": 32.4,
+            "color": "Blanco"
+        }
+    ]
+}

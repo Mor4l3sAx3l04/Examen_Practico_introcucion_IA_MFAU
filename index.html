@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Estadístico</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-matrix"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+</head>
+
+<body>
+
+  <div class="particles"></div>
+
+  <header>
+    <h1>Dashboard Inteligente de Datos</h1>
+    <p>Análisis interactivo generado automáticamente</p>
+  </header>
+
+  <section class="cards" id="cards"></section>
+
+  <section class="panel">
+
+    <div class="controls">
+      <input type="text" id="buscar" placeholder="Buscar color...">
+
+      <button id="descargar">
+        Descargar JSON
+      </button>
+    </div>
+
+    <div id="estadisticas"></div>
+
+  </section>
+
+  <section class="charts-grid">
+
+    <div class="chart-box">
+      <canvas id="correlacionChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="boxplot"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="barras"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="pastel"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="poligono"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="histograma"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="radar"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="scatter"></canvas>
+    </div>
+
+  </section>
+
+  <section class="tabla-section">
+
+    <h2>Datos Analizados</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Peso</th>
+          <th>Altura</th>
+          <th>Velocidad</th>
+          <th>Color</th>
+        </tr>
+      </thead>
+
+      <tbody id="tabla-datos"></tbody>
+
+    </table>
+
+    <h2>Top Velocidades</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Peso</th>
+          <th>Altura</th>
+          <th>Velocidad</th>
+          <th>Color</th>
+        </tr>
+      </thead>
+
+      <tbody id="ranking"></tbody>
+
+    </table>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

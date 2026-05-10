@@ -1,0 +1,270 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:'Segoe UI';
+
+  background:
+  radial-gradient(circle at top left,#0f172a,#020617);
+
+  color:white;
+
+  min-height:100vh;
+
+  overflow-x:hidden;
+}
+
+header{
+
+  text-align:center;
+
+  padding:40px;
+}
+
+header h1{
+
+  font-size:3rem;
+
+  background:linear-gradient(90deg,#00f5ff,#ff00ea);
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+}
+
+.cards{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+  gap:20px;
+
+  padding:30px;
+}
+
+.card{
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(10px);
+
+  border:1px solid rgba(255,255,255,0.1);
+
+  border-radius:20px;
+
+  padding:25px;
+
+  text-align:center;
+
+  transition:0.4s;
+}
+
+.card:hover{
+
+  transform:translateY(-10px) scale(1.03);
+
+  box-shadow:0 0 25px #00f5ff;
+}
+
+.card h3{
+
+  margin-bottom:10px;
+}
+
+.counter{
+
+  font-size:2rem;
+
+  font-weight:bold;
+}
+
+.panel{
+
+  width:90%;
+
+  margin:auto;
+
+  background:rgba(255,255,255,0.05);
+
+  padding:20px;
+
+  border-radius:20px;
+
+  margin-bottom:30px;
+}
+
+.controls{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:20px;
+
+  margin-bottom:20px;
+
+  flex-wrap:wrap;
+}
+
+input{
+
+  padding:12px;
+
+  width:300px;
+
+  border:none;
+
+  border-radius:12px;
+
+  outline:none;
+}
+
+button{
+
+  padding:12px 20px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#00f5ff;
+
+  color:#000;
+
+  cursor:pointer;
+
+  font-weight:bold;
+
+  transition:0.3s;
+}
+
+button:hover{
+
+  transform:scale(1.05);
+
+  background:#00ff88;
+}
+
+.insight{
+
+  margin:10px 0;
+
+  font-size:1.1rem;
+}
+
+.charts-grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(450px,1fr));
+
+  gap:30px;
+
+  padding:30px;
+}
+
+.chart-box{
+
+  background:rgba(255,255,255,0.05);
+
+  border-radius:20px;
+
+  padding:20px;
+
+  backdrop-filter:blur(8px);
+
+  transition:0.4s;
+}
+
+.chart-box:hover{
+
+  transform:scale(1.02);
+
+  box-shadow:0 0 20px #8b5cf6;
+}
+
+canvas{
+
+  width:100% !important;
+
+  height:350px !important;
+}
+
+.tabla-section{
+
+  width:90%;
+
+  margin:auto;
+
+  margin-bottom:50px;
+}
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+  overflow:hidden;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(8px);
+}
+
+th{
+
+  background:#00f5ff;
+
+  color:black;
+}
+
+th,td{
+
+  padding:15px;
+
+  text-align:center;
+}
+
+tr{
+
+  transition:0.3s;
+}
+
+tr:hover{
+
+  background:rgba(255,255,255,0.1);
+}
+
+.insight{
+
+  background:
+  rgba(255,255,255,0.08);
+
+  padding:15px;
+
+  border-radius:12px;
+
+  margin:10px;
+
+  transition:0.3s;
+}
+
+.insight:hover{
+
+  transform:scale(1.03);
+
+  box-shadow:0 0 15px #00f5ff;
+}
+
+table{
+
+  margin-bottom:40px;
+}
